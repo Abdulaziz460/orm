@@ -59,3 +59,4 @@ trustPolicyExclude:
   # (the ~6.21.0 range @types/node 22 pins) does not. A scratch install that
   # resolves it fresh trips the downgrade check; the workspace lockfile does not.
   - undici-types@6.21.0
+trustLockfile: true
